@@ -167,18 +167,6 @@ CSI Ps a                          | HPR               | Moves cursor to the righ
 CSI Ps c                          | DA                | Primary Device Attribute. The default value of Ps is 0.
                                   |                   | Ps = 0    Asks for the terminal`s architectural class and basic attributes.
                                   |                   | Response: Depends the Terminal ID setting.
-                                  |                   |   VT100     ESC [ 1 ; 2 c
-                                  |                   |   VT100J    ESC [ 5 ; 2 c
-                                  |                   |   VT101     ESC [ 1 ; 0 c
-                                  |                   |   VT102     ESC [ 6 c
-                                  |                   |   VT102J    ESC [ 15 c
-                                  |                   |   VT220J    ESC [ 62 ; 1 ; 2 ; 5 ; 6 ; 7 ; 8 c
-                                  |                   |   VT282     ESC [ 62 ; 1 ; 2 ; 4 ; 5 ; 6 ; 7 ; 8 ; 10 ; 11 c
-                                  |                   |   VT320     CSI 63 ; 1 ; 2 ; 6 ; 7 ; 8 c
-                                  |                   |   VT382     CSI 63 ; 1 ; 2 ; 4 ; 5 ; 6 ; 7 ; 8 ; 10 ; 15 c
-                                  |                   |   VT420     CSI 64 ; 1 ; 2 ; 7 ; 8 ; 9 ; 15 ; 18 ; 21 c
-                                  |                   |   VT520     CSI 65 ; 1 ; 2 ; 7 ; 8 ; 9 ; 12 ; 18 ; 19 ; 21 ; 23 ; 24 ; 42 ; 44 ; 45 ; 46 c
-                                  |                   |   VT525     CSI 65 ; 1 ; 2 ; 7 ; 9 ; 12 ; 18 ; 19 ; 21 ; 22 ; 23 ; 24 ; 42 ; 44 ; 45 ; 46 c
 CSI Ps d                          | VPA               | Move to the corresponding vertical position (line Ps) of the current column. The default value of Ps is 1.
 CSI Ps e                          | VPR               | Moves cursor down Ps lines in the same column. The default value of Ps is 1.
 CSI Ps1 ; Ps2 f                   | HVP               | Moves cursor to the Ps1-th line and to the Ps2-th column. The default value of Ps1 and Ps2 is 1.
@@ -249,7 +237,6 @@ CSI = Ps c                        | DA3 (Tertiary DA) | Tertiary Device Attribut
                                   |                   |               dddddddd  Terminal Unique ID
 CSI > Ps c                        | DA2 (Secondary DA)| Secondary Device Attribute. The default value of Ps is 0.
                                   |                   | Ps = 0      Secondary Device Attribute request.
-                                  |                   |         Response: CSI > 32 ; 100 ; 2 c
 CSI ? Ps J                        | DECSED            | Selective erase in display. DECSED only erase characters defined as erasable by the DECSCA control function. The default value of Ps is 0.
                                   |                   | Ps = 0      Erase from cursor through the end of the display.
                                   |                   |    = 1      Erase from the beginning of the display through the cursor.
