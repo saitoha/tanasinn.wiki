@@ -483,6 +483,8 @@ DCS $ q Pt ST                                     | DECRQSS          | Request s
 DCS Pfn;Pcn;Pe;Pcmw;Pw;Pt;Pcmh;Pcss;Dscs{ ... ST  | DECDLD           | 
 DCS Pm q ... ST                                   | Sixel            |
 DCS + q ... ST                                    | Termcap Request  |
+
+
 # OSC Sequence
 
 Format
@@ -490,35 +492,35 @@ Format
 OSC Ps ; Pt ST
 OSC Ps ; Pt BEL
 
-Ps        | Description
-------------------------------------------------------------------------------------------------------
-0, 2      | Change window title to Pt.
-4         | Change color.
-          | Pt = c ; spec
-          | Change color number c to the color specified by spec.
-          | spec accepts following formats.
-          | rgb:r/g/b
-          | rgb:rr/gg/bb
-          | rgb:rrr/ggg/bbb
-          | rgb:rrrr/gggg/bbbb
-          | #rgb
-          | #rrggbb
-          | #rrrgggbbb
-          | #rrrrggggbbbb
-9         | Display notification message (Growl is required in Mac OSX).
-10        | Change VT Window's text foreground color to Pt. Format of Pt is same as OSC 4's spec.
-11        | Change VT Window's text background color to Pt. Format of Pt is same as OSC 4's spec.
-12        | Change cursor color to Pt. Format of Pt is same as OSC 4's spec.
-52        | Clipboard access.
-          | Pt = Pc ; Pd
-          | Change the contents of clipboard Pc to Pd.
-          | Pc: ignored.
-          | Pd: new clipboard contents. encoded in base64.
-          | If Pd is "?", terminal returns OSC 52
-104       | Reset text color.
-110       | Reset foreground color.
-111       | Reset background color.
-112       | Reset cursor color.
+Ps        | Mnemonic  | Description
+----------|-----------|------------------------------------------------------------------------------------------
+0,2       | -         | Change window title to Pt.
+4         | -         | Change color.
+          |           | Pt = c ; spec
+          |           | Change color number c to the color specified by spec.
+          |           | spec accepts following formats.
+          |           | rgb:r/g/b
+          |           | rgb:rr/gg/bb
+          |           | rgb:rrr/ggg/bbb
+          |           | rgb:rrrr/gggg/bbbb
+          |           | #rgb
+          |           | #rrggbb
+          |           | #rrrgggbbb
+          |           | #rrrrggggbbbb
+9         | -         | Display notification message (Growl is required in Mac OSX).
+10        | -         | Change VT Window's text foreground color to Pt. Format of Pt is same as OSC 4's spec.
+11        | -         | Change VT Window's text background color to Pt. Format of Pt is same as OSC 4's spec.
+12        | -         | Change cursor color to Pt. Format of Pt is same as OSC 4's spec.
+52        | -         | Clipboard access.
+          |           | Pt = Pc ; Pd
+          |           | Change the contents of clipboard Pc to Pd.
+          |           | Pc: ignored.
+          |           | Pd: new clipboard contents. encoded in base64.
+          |           | If Pd is "?", terminal returns OSC 52
+104       | -         | Reset text color.
+110       | -         | Reset foreground color.
+111       | -         | Reset background color.
+112       | -         | Reset cursor color.
 
 
 # SOS Sequence
