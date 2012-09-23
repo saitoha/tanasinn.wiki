@@ -83,13 +83,13 @@ Sequence      |                        |
 --------------|------------------------|-------------------------
 ESC 6         | DECBI                  | TODO:
 ESC 7         | DECSC                  | Save the following items.
-              |                        |   - Cursor position
-              |                        |   - Character attributes (SGR)
-              |                        |   - GL and GR state
-              |                        |   - Wrap flag
-              |                        |   - Origin mode state
-              |                        |   - Selective erase attribute (DECSCA)
-              |                        |   - Any single SS2 or SS3 functions sent
+              |                        |   Cursor position
+              |                        |   Character attributes (SGR)
+              |                        |   GL and GR state
+              |                        |   Wrap flag
+              |                        |   Origin mode state
+              |                        |   Selective erase attribute (DECSCA)
+              |                        |   Any single SS2 or SS3 functions sent
 ESC 8         | DECRC                  | Restores the terminal to the state saved by the save cursor (DECSC) function. 
 ESC 9         | DECFI                  | TODO:
 ESC >         | DECKPAM/DECPAM         | Using Application Keypad Mode.
