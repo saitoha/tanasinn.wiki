@@ -202,6 +202,8 @@ CSI Ps * y                        | DECRQCRA          | Request Checksum of Rect
 CSI Ps y                          | DECTST            | Invoke Confidence Test.
 CSI Ps $ w                        | DECRQPSR          | Request Presentation State Report.
 CSI Ps x                          | DECREQTPARM       | Request Terminal Parameters.
+CSI & u                           | DECRQUPSS         | Request User-Preferred Supplemental Set,
+                                  |                   | Reply: DCS 1 ! u A ST
 CSI Ps SP @                       | SL                | Scroll Left.
 CSI Ps SP A                       | SR                | Scroll Right.
 CSI Ps b                          | REP               | Repeat the preceding graphic character.
