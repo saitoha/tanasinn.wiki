@@ -24,7 +24,7 @@ CSI Ps K                          | EL                | Erase in line. The defau
                                   |                   | Ps = 0      Erase from the cursor through the end of the line.
                                   |                   |    = 1      Erase from the beginning of the line through the cursor.
                                   |                   |    = 2      Erase the complete of line.
-CSI Ps L                          | IL                | Inserts Ps lines, stgarting at the cursor. The default value of Ps is 1.
+CSI Ps L                          | IL                | Inserts Ps lines, starting at the cursor. The default value of Ps is 1.
 CSI Ps M                          | DL                | Deletes Ps lines in the scrolling region, starting with the line that has the cursor. The default value of Ps is 1.
 CSI Ps P                          | DCH               | Deletes Ps characters from the cursor position to the right. The default value of Ps is 1.
 CSI Ps S                          | SU                | Scroll up Ps lines. The default value of Ps is 1.
